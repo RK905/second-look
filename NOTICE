@@ -1,0 +1,15 @@
+second-look
+
+This project contains a modified version of skills/discernment-nudge
+(SKILL.md) from https://github.com/anthropics/skills (Anthropic), licensed
+under the Apache License, Version 2.0 (see LICENSE).
+
+Modified by Rayen Kamta / GeeksDoByte (Rayen@geeksdobyte.com), 2026.
+
+Changes: renamed to second-look; cut the SKILL.md to about a third of its length; condensed
+the long trigger description; turned the prose "when to offer" section into
+six one-line triggers; merged the separate "when not to", "four patterns",
+"opinion" and "boundary call" sections into one skip list with one line per
+rule; replaced the prompt-writing prose with a three-row job/example table
+and a single rules line; tightened the output format section; removed the
+references to Anthropic's AI Fluency framework so the skill stands alone.
